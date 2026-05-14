@@ -1,0 +1,59 @@
+pickup_borough,pickup_zone,Trips,Total_Revenue,marketplace_pressure_score,marketplace_priority,business_opportunity_score,business_opportunity_segment,Business_Recommendation
+Queens,JFK Airport,13704,1108907.88,76.96,Critical Monitoring Zone,92.16,Strategic Revenue Zone,Prioritize driver allocation and incentive monitoring in JFK Airport; this zone combines high operational pressure and strong revenue opportunity.
+Manhattan,Midtown Center,14305,340290.42,67.53,High Priority Zone,47.39,Moderate Opportunity Zone,Monitor operational pressure in Midtown Center; consider temporary driver incentives during peak hours.
+Manhattan,Upper East Side North,13443,272148.31,63.63,High Priority Zone,44.7,Moderate Opportunity Zone,Monitor operational pressure in Upper East Side North; consider temporary driver incentives during peak hours.
+Manhattan,Upper East Side South,14135,281277.53,62.98,High Priority Zone,43.16,Moderate Opportunity Zone,Monitor operational pressure in Upper East Side South; consider temporary driver incentives during peak hours.
+Manhattan,Midtown East,10551,244744.18,60.04,High Priority Zone,41.42,Moderate Opportunity Zone,Monitor operational pressure in Midtown East; consider temporary driver incentives during peak hours.
+Manhattan,Penn Station/Madison Sq West,10497,255590.47,57.3,High Priority Zone,36.81,Moderate Opportunity Zone,Monitor operational pressure in Penn Station/Madison Sq West; consider temporary driver incentives during peak hours.
+Manhattan,Times Sq/Theatre District,10297,274718.2,54.66,Medium Priority Zone,37.39,Moderate Opportunity Zone,Maintain standard monitoring for Times Sq/Theatre District; no immediate pressure signal detected.
+Queens,LaGuardia Airport,8835,582685.99,54.01,Medium Priority Zone,67.96,High Opportunity Zone,Protect service availability in LaGuardia Airport; this zone has strong revenue potential and high-value trip concentration.
+Manhattan,Lincoln Square East,10442,219761.07,52.41,Medium Priority Zone,34.91,Standard Opportunity Zone,Maintain standard monitoring for Lincoln Square East; no immediate pressure signal detected.
+Manhattan,Midtown North,8495,199711.33,51.02,Medium Priority Zone,33.34,Standard Opportunity Zone,Maintain standard monitoring for Midtown North; no immediate pressure signal detected.
+Manhattan,Upper West Side South,8916,188880.91,50.62,Medium Priority Zone,34.07,Standard Opportunity Zone,Maintain standard monitoring for Upper West Side South; no immediate pressure signal detected.
+Manhattan,Murray Hill,7963,181687.8,50.36,Medium Priority Zone,32.59,Standard Opportunity Zone,Maintain standard monitoring for Murray Hill; no immediate pressure signal detected.
+Manhattan,East Chelsea,7584,187101.32,48.31,Medium Priority Zone,29.46,Standard Opportunity Zone,Maintain standard monitoring for East Chelsea; no immediate pressure signal detected.
+Manhattan,Lenox Hill East,6353,142728.41,48.01,Medium Priority Zone,31.23,Standard Opportunity Zone,Maintain standard monitoring for Lenox Hill East; no immediate pressure signal detected.
+Manhattan,Lenox Hill West,7494,153373.99,46.9,Medium Priority Zone,30.31,Standard Opportunity Zone,Maintain standard monitoring for Lenox Hill West; no immediate pressure signal detected.
+Manhattan,Union Sq,7441,162458.0,46.84,Medium Priority Zone,28.69,Standard Opportunity Zone,Maintain standard monitoring for Union Sq; no immediate pressure signal detected.
+Manhattan,Upper West Side North,6285,130422.43,45.58,Medium Priority Zone,29.92,Standard Opportunity Zone,Maintain standard monitoring for Upper West Side North; no immediate pressure signal detected.
+Manhattan,Midtown South,6403,152273.16,43.16,Medium Priority Zone,26.28,Standard Opportunity Zone,Maintain standard monitoring for Midtown South; no immediate pressure signal detected.
+Manhattan,Sutton Place/Turtle Bay North,5448,115214.69,42.9,Medium Priority Zone,26.29,Standard Opportunity Zone,Maintain standard monitoring for Sutton Place/Turtle Bay North; no immediate pressure signal detected.
+Manhattan,Yorkville East,4252,92258.26,42.47,Medium Priority Zone,28.48,Standard Opportunity Zone,Maintain standard monitoring for Yorkville East; no immediate pressure signal detected.
+Manhattan,Clinton East,7442,169655.31,42.23,Medium Priority Zone,26.1,Standard Opportunity Zone,Maintain standard monitoring for Clinton East; no immediate pressure signal detected.
+Manhattan,West Chelsea/Hudson Yards,4907,117047.98,42.18,Medium Priority Zone,24.39,Standard Opportunity Zone,Maintain standard monitoring for West Chelsea/Hudson Yards; no immediate pressure signal detected.
+Manhattan,Central Park,4750,104444.15,41.95,Medium Priority Zone,25.12,Standard Opportunity Zone,Maintain standard monitoring for Central Park; no immediate pressure signal detected.
+Manhattan,Garment District,4629,109948.37,41.77,Medium Priority Zone,24.59,Standard Opportunity Zone,Maintain standard monitoring for Garment District; no immediate pressure signal detected.
+Manhattan,Yorkville West,5823,119493.66,41.1,Medium Priority Zone,26.63,Standard Opportunity Zone,Maintain standard monitoring for Yorkville West; no immediate pressure signal detected.
+Manhattan,Gramercy,5823,126838.69,41.03,Medium Priority Zone,24.63,Standard Opportunity Zone,Maintain standard monitoring for Gramercy; no immediate pressure signal detected.
+Manhattan,UN/Turtle Bay South,3240,78521.58,39.85,Medium Priority Zone,24.95,Standard Opportunity Zone,Maintain standard monitoring for UN/Turtle Bay South; no immediate pressure signal detected.
+Manhattan,Lincoln Square West,3443,70904.82,38.69,Medium Priority Zone,23.8,Standard Opportunity Zone,Maintain standard monitoring for Lincoln Square West; no immediate pressure signal detected.
+Manhattan,Battery Park City,1567,50338.29,38.69,Medium Priority Zone,25.41,Standard Opportunity Zone,Maintain standard monitoring for Battery Park City; no immediate pressure signal detected.
+Manhattan,TriBeCa/Civic Center,3654,95412.52,38.54,Medium Priority Zone,22.53,Standard Opportunity Zone,Maintain standard monitoring for TriBeCa/Civic Center; no immediate pressure signal detected.
+Manhattan,Manhattan Valley,2362,48930.81,38.47,Medium Priority Zone,23.89,Standard Opportunity Zone,Maintain standard monitoring for Manhattan Valley; no immediate pressure signal detected.
+Manhattan,Flatiron,4496,97629.93,38.42,Medium Priority Zone,21.89,Standard Opportunity Zone,Maintain standard monitoring for Flatiron; no immediate pressure signal detected.
+Manhattan,West Village,6701,149257.72,37.19,Medium Priority Zone,19.59,Standard Opportunity Zone,Maintain standard monitoring for West Village; no immediate pressure signal detected.
+Manhattan,Greenwich Village North,3975,87499.78,36.99,Medium Priority Zone,19.61,Standard Opportunity Zone,Maintain standard monitoring for Greenwich Village North; no immediate pressure signal detected.
+Manhattan,World Trade Center,1298,41866.41,36.95,Medium Priority Zone,20.96,Standard Opportunity Zone,Maintain standard monitoring for World Trade Center; no immediate pressure signal detected.
+Manhattan,Kips Bay,3227,69313.93,36.79,Medium Priority Zone,21.39,Standard Opportunity Zone,Maintain standard monitoring for Kips Bay; no immediate pressure signal detected.
+Manhattan,Morningside Heights,1331,30634.23,35.08,Medium Priority Zone,20.22,Standard Opportunity Zone,Maintain standard monitoring for Morningside Heights; no immediate pressure signal detected.
+Manhattan,East Harlem South,1732,36008.23,34.49,Stable Zone,20.23,Standard Opportunity Zone,Maintain standard monitoring for East Harlem South; no immediate pressure signal detected.
+Manhattan,Financial District South,687,22960.92,34.08,Stable Zone,18.89,Standard Opportunity Zone,Maintain standard monitoring for Financial District South; no immediate pressure signal detected.
+Manhattan,Financial District North,1176,37221.5,33.91,Stable Zone,20.29,Standard Opportunity Zone,Maintain standard monitoring for Financial District North; no immediate pressure signal detected.
+Manhattan,East Village,6402,141355.91,33.64,Stable Zone,17.27,Standard Opportunity Zone,Maintain standard monitoring for East Village; no immediate pressure signal detected.
+Manhattan,Bloomingdale,766,16531.37,33.17,Stable Zone,18.57,Standard Opportunity Zone,Maintain standard monitoring for Bloomingdale; no immediate pressure signal detected.
+Manhattan,Seaport,403,12244.44,32.4,Stable Zone,17.65,Standard Opportunity Zone,Maintain standard monitoring for Seaport; no immediate pressure signal detected.
+Manhattan,Clinton West,1618,36562.16,32.35,Stable Zone,18.25,Standard Opportunity Zone,Maintain standard monitoring for Clinton West; no immediate pressure signal detected.
+Manhattan,Central Harlem,625,13054.14,32.26,Stable Zone,16.99,Standard Opportunity Zone,Maintain standard monitoring for Central Harlem; no immediate pressure signal detected.
+Manhattan,SoHo,1974,46971.25,31.23,Stable Zone,14.39,Standard Opportunity Zone,Maintain standard monitoring for SoHo; no immediate pressure signal detected.
+Manhattan,Stuy Town/Peter Cooper Village,348,8163.52,31.05,Stable Zone,16.5,Standard Opportunity Zone,Maintain standard monitoring for Stuy Town/Peter Cooper Village; no immediate pressure signal detected.
+Manhattan,Hudson Sq,1330,30886.25,30.76,Stable Zone,15.76,Standard Opportunity Zone,Maintain standard monitoring for Hudson Sq; no immediate pressure signal detected.
+Unknown,Unknown Zone,930,24927.05,30.66,Stable Zone,17.82,Standard Opportunity Zone,Maintain standard monitoring for Unknown Zone; no immediate pressure signal detected.
+Manhattan,Little Italy/NoLiTa,2413,56624.5,30.12,Stable Zone,12.98,Standard Opportunity Zone,Maintain standard monitoring for Little Italy/NoLiTa; no immediate pressure signal detected.
+Queens,East Elmhurst,1174,75300.9,30.08,Stable Zone,39.89,Moderate Opportunity Zone,Maintain standard monitoring for East Elmhurst; no immediate pressure signal detected.
+Manhattan,Meatpacking/West Village West,2217,54748.0,29.88,Stable Zone,13.63,Standard Opportunity Zone,Maintain standard monitoring for Meatpacking/West Village West; no immediate pressure signal detected.
+Manhattan,East Harlem North,567,11931.85,29.31,Stable Zone,15.54,Standard Opportunity Zone,Maintain standard monitoring for East Harlem North; no immediate pressure signal detected.
+Manhattan,Greenwich Village South,3866,86778.55,27.49,Stable Zone,10.79,Standard Opportunity Zone,Maintain standard monitoring for Greenwich Village South; no immediate pressure signal detected.
+Manhattan,Chinatown,387,10945.83,27.02,Stable Zone,10.75,Standard Opportunity Zone,Maintain standard monitoring for Chinatown; no immediate pressure signal detected.
+Manhattan,Two Bridges/Seward Park,346,9245.61,26.46,Stable Zone,10.0,Standard Opportunity Zone,Maintain standard monitoring for Two Bridges/Seward Park; no immediate pressure signal detected.
+Manhattan,Lower East Side,2746,68338.3,21.25,Stable Zone,6.02,Standard Opportunity Zone,Maintain standard monitoring for Lower East Side; no immediate pressure signal detected.
+Manhattan,Alphabet City,308,7254.65,18.45,Stable Zone,3.1,Standard Opportunity Zone,Maintain standard monitoring for Alphabet City; no immediate pressure signal detected.

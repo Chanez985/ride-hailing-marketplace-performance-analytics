@@ -1,0 +1,10 @@
+Feature,Importance
+trips_lag_1,0.6487
+rolling_mean_3h,0.2282
+hour,0.087
+trips_lag_24,0.0277
+rolling_mean_24h,0.0033
+day,0.0021
+day_of_week,0.0016
+is_peak_hour,0.0011
+is_weekend,0.0004

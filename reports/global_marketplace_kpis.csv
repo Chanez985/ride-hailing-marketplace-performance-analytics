@@ -1,0 +1,22 @@
+KPI,Value
+Total Trips,289322
+Total Marketplace Revenue,7867884.31
+Total Fare Amount,5311276.87
+Total Tips,980967.52
+Average Trip Value,27.19
+Median Trip Value,20.16
+Average Distance (km),5.28
+Median Distance (km),2.74
+Average Duration (min),14.96
+Median Duration (min),11.72
+Average Speed (km/h),18.51
+Median Speed (km/h),15.57
+Average Tip Rate (%),12.1
+Peak Hour Trips,109299
+Peak Hour Share (%),37.78
+High-Value Trips,28938
+High-Value Trip Share (%),10.0
+Operational Pressure Trips,98
+Operational Pressure Share (%),0.03
+Top Pickup Borough,Manhattan
+Top Pickup Zone,Midtown Center

@@ -1,0 +1,6 @@
+revenue_segment,Trips,Total_Revenue,Average_Trip_Value,Median_Trip_Value,Average_Distance_KM,Average_Duration_Min,Trip_Share,Revenue_Share
+Low Value,63450,803554.73,12.66,12.96,1.3,5.38,21.93,10.21
+Standard Value,160275,3325757.42,20.75,20.12,3.01,12.39,55.4,42.27
+High Value,40716,1604045.77,39.4,36.96,8.94,25.54,14.07,20.39
+Premium Value,21363,1712044.22,80.14,80.05,22.75,37.5,7.38,21.76
+Exceptional Value,3518,422482.17,120.09,107.04,32.08,45.37,1.22,5.37

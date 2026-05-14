@@ -1,0 +1,8 @@
+pickup_day_name,Trips,Total_Revenue,Average_Trip_Value,Average_Duration_Min,Average_Distance_KM,High_Value_Trip_Share
+Monday,39521,1138082.32,28.8,15.02,5.98,12.78
+Tuesday,45394,1249149.36,27.52,15.51,5.21,10.16
+Wednesday,48249,1320157.5,27.36,15.5,5.13,9.75
+Thursday,41932,1149752.0,27.42,15.66,5.12,9.38
+Friday,39744,1080045.41,27.18,15.27,5.18,9.63
+Saturday,41470,1034638.14,24.95,13.83,4.75,7.17
+Sunday,33012,896059.58,27.14,13.49,5.74,11.63

@@ -1,0 +1,21 @@
+pickup_borough,pickup_zone,Trips,Total_Revenue,marketplace_pressure_score,marketplace_priority,business_opportunity_score,business_opportunity_segment
+Queens,JFK Airport,13704,1108907.88,76.96,Critical Monitoring Zone,92.16,Strategic Revenue Zone
+Manhattan,Midtown Center,14305,340290.42,67.53,High Priority Zone,47.39,Moderate Opportunity Zone
+Manhattan,Upper East Side North,13443,272148.31,63.63,High Priority Zone,44.7,Moderate Opportunity Zone
+Manhattan,Upper East Side South,14135,281277.53,62.98,High Priority Zone,43.16,Moderate Opportunity Zone
+Manhattan,Midtown East,10551,244744.18,60.04,High Priority Zone,41.42,Moderate Opportunity Zone
+Manhattan,Penn Station/Madison Sq West,10497,255590.47,57.3,High Priority Zone,36.81,Moderate Opportunity Zone
+Manhattan,Times Sq/Theatre District,10297,274718.2,54.66,Medium Priority Zone,37.39,Moderate Opportunity Zone
+Queens,LaGuardia Airport,8835,582685.99,54.01,Medium Priority Zone,67.96,High Opportunity Zone
+Manhattan,Lincoln Square East,10442,219761.07,52.41,Medium Priority Zone,34.91,Standard Opportunity Zone
+Manhattan,Midtown North,8495,199711.33,51.02,Medium Priority Zone,33.34,Standard Opportunity Zone
+Manhattan,Upper West Side South,8916,188880.91,50.62,Medium Priority Zone,34.07,Standard Opportunity Zone
+Manhattan,Murray Hill,7963,181687.8,50.36,Medium Priority Zone,32.59,Standard Opportunity Zone
+Manhattan,East Chelsea,7584,187101.32,48.31,Medium Priority Zone,29.46,Standard Opportunity Zone
+Manhattan,Lenox Hill East,6353,142728.41,48.01,Medium Priority Zone,31.23,Standard Opportunity Zone
+Manhattan,Lenox Hill West,7494,153373.99,46.9,Medium Priority Zone,30.31,Standard Opportunity Zone
+Manhattan,Union Sq,7441,162458.0,46.84,Medium Priority Zone,28.69,Standard Opportunity Zone
+Manhattan,Upper West Side North,6285,130422.43,45.58,Medium Priority Zone,29.92,Standard Opportunity Zone
+Manhattan,Midtown South,6403,152273.16,43.16,Medium Priority Zone,26.28,Standard Opportunity Zone
+Manhattan,Sutton Place/Turtle Bay North,5448,115214.69,42.9,Medium Priority Zone,26.29,Standard Opportunity Zone
+Manhattan,Yorkville East,4252,92258.26,42.47,Medium Priority Zone,28.48,Standard Opportunity Zone

@@ -1,0 +1,59 @@
+pickup_borough,pickup_zone,Trips,Total_Revenue,Average_Trip_Value,Average_Duration_Min,Average_Speed_KMH,Peak_Hour_Share,High_Value_Trip_Share,marketplace_pressure_score,marketplace_priority,business_opportunity_score,business_opportunity_segment
+Queens,JFK Airport,13704,1108907.88,80.92,37.54,43.75,36.95,81.5,76.96,Critical Monitoring Zone,92.16,Strategic Revenue Zone
+Manhattan,Midtown Center,14305,340290.42,23.79,13.88,14.64,40.89,4.5,67.53,High Priority Zone,47.39,Moderate Opportunity Zone
+Manhattan,Upper East Side North,13443,272148.31,20.24,11.21,15.95,43.24,1.83,63.63,High Priority Zone,44.7,Moderate Opportunity Zone
+Manhattan,Upper East Side South,14135,281277.53,19.9,11.16,14.76,38.91,1.85,62.98,High Priority Zone,43.16,Moderate Opportunity Zone
+Manhattan,Midtown East,10551,244744.18,23.2,13.34,15.34,44.89,3.9,60.04,High Priority Zone,41.42,Moderate Opportunity Zone
+Manhattan,Penn Station/Madison Sq West,10497,255590.47,24.35,15.35,14.37,37.59,3.55,57.3,High Priority Zone,36.81,Moderate Opportunity Zone
+Manhattan,Times Sq/Theatre District,10297,274718.2,26.68,15.16,16.24,35.49,8.85,54.66,Medium Priority Zone,37.39,Moderate Opportunity Zone
+Queens,LaGuardia Airport,8835,582685.99,65.95,27.01,37.35,35.81,82.24,54.01,Medium Priority Zone,67.96,High Opportunity Zone
+Manhattan,Lincoln Square East,10442,219761.07,21.05,11.63,16.84,37.22,2.12,52.41,Medium Priority Zone,34.91,Standard Opportunity Zone
+Manhattan,Midtown North,8495,199711.33,23.51,13.34,15.42,38.83,4.72,51.02,Medium Priority Zone,33.34,Standard Opportunity Zone
+Manhattan,Upper West Side South,8916,188880.91,21.18,11.57,17.33,40.59,2.52,50.62,Medium Priority Zone,34.07,Standard Opportunity Zone
+Manhattan,Murray Hill,7963,181687.8,22.82,13.2,15.64,40.27,3.55,50.36,Medium Priority Zone,32.59,Standard Opportunity Zone
+Manhattan,East Chelsea,7584,187101.32,24.67,15.17,15.41,35.83,4.02,48.31,Medium Priority Zone,29.46,Standard Opportunity Zone
+Manhattan,Lenox Hill East,6353,142728.41,22.47,13.0,16.93,44.01,2.69,48.01,Medium Priority Zone,31.23,Standard Opportunity Zone
+Manhattan,Lenox Hill West,7494,153373.99,20.47,11.38,16.55,39.91,2.01,46.9,Medium Priority Zone,30.31,Standard Opportunity Zone
+Manhattan,Union Sq,7441,162458.0,21.83,12.7,15.0,37.08,2.06,46.84,Medium Priority Zone,28.69,Standard Opportunity Zone
+Manhattan,Upper West Side North,6285,130422.43,20.75,11.44,17.62,43.1,1.96,45.58,Medium Priority Zone,29.92,Standard Opportunity Zone
+Manhattan,Midtown South,6403,152273.16,23.78,13.41,15.72,34.81,4.92,43.16,Medium Priority Zone,26.28,Standard Opportunity Zone
+Manhattan,Sutton Place/Turtle Bay North,5448,115214.69,21.15,12.16,16.1,40.05,2.11,42.9,Medium Priority Zone,26.29,Standard Opportunity Zone
+Manhattan,Yorkville East,4252,92258.26,21.7,11.37,18.78,46.78,2.85,42.47,Medium Priority Zone,28.48,Standard Opportunity Zone
+Manhattan,Clinton East,7442,169655.31,22.8,12.54,17.43,31.94,3.82,42.23,Medium Priority Zone,26.1,Standard Opportunity Zone
+Manhattan,West Chelsea/Hudson Yards,4907,117047.98,23.85,14.26,15.64,37.91,2.79,42.18,Medium Priority Zone,24.39,Standard Opportunity Zone
+Manhattan,Central Park,4750,104444.15,21.99,12.85,15.95,40.19,2.36,41.95,Medium Priority Zone,25.12,Standard Opportunity Zone
+Manhattan,Garment District,4629,109948.37,23.75,14.03,15.02,38.13,4.97,41.77,Medium Priority Zone,24.59,Standard Opportunity Zone
+Manhattan,Yorkville West,5823,119493.66,20.52,10.78,18.63,39.53,2.13,41.1,Medium Priority Zone,26.63,Standard Opportunity Zone
+Manhattan,Gramercy,5823,126838.69,21.78,12.28,16.66,36.01,2.34,41.03,Medium Priority Zone,24.63,Standard Opportunity Zone
+Manhattan,UN/Turtle Bay South,3240,78521.58,24.24,13.52,17.44,42.87,5.77,39.85,Medium Priority Zone,24.95,Standard Opportunity Zone
+Manhattan,Lincoln Square West,3443,70904.82,20.59,11.39,17.35,42.96,1.71,38.69,Medium Priority Zone,23.8,Standard Opportunity Zone
+Manhattan,Battery Park City,1567,50338.29,32.12,17.07,22.79,47.29,8.55,38.69,Medium Priority Zone,25.41,Standard Opportunity Zone
+Manhattan,TriBeCa/Civic Center,3654,95412.52,26.11,15.08,18.44,38.15,4.27,38.54,Medium Priority Zone,22.53,Standard Opportunity Zone
+Manhattan,Manhattan Valley,2362,48930.81,20.72,11.89,17.69,46.32,2.16,38.47,Medium Priority Zone,23.89,Standard Opportunity Zone
+Manhattan,Flatiron,4496,97629.93,21.71,12.45,15.77,36.08,2.47,38.42,Medium Priority Zone,21.89,Standard Opportunity Zone
+Manhattan,West Village,6701,149257.72,22.27,12.9,16.08,25.62,1.63,37.19,Medium Priority Zone,19.59,Standard Opportunity Zone
+Manhattan,Greenwich Village North,3975,87499.78,22.01,13.12,14.82,34.31,2.29,36.99,Medium Priority Zone,19.61,Standard Opportunity Zone
+Manhattan,World Trade Center,1298,41866.41,32.25,18.87,19.99,41.45,8.63,36.95,Medium Priority Zone,20.96,Standard Opportunity Zone
+Manhattan,Kips Bay,3227,69313.93,21.48,12.57,17.71,39.73,1.89,36.79,Medium Priority Zone,21.39,Standard Opportunity Zone
+Manhattan,Morningside Heights,1331,30634.23,23.02,13.94,18.34,43.05,3.83,35.08,Medium Priority Zone,20.22,Standard Opportunity Zone
+Manhattan,East Harlem South,1732,36008.23,20.79,12.83,18.9,42.44,2.77,34.49,Stable Zone,20.23,Standard Opportunity Zone
+Manhattan,Financial District South,687,22960.92,33.42,19.93,23.4,40.9,7.86,34.08,Stable Zone,18.89,Standard Opportunity Zone
+Manhattan,Financial District North,1176,37221.5,31.65,17.54,23.21,41.33,7.74,33.91,Stable Zone,20.29,Standard Opportunity Zone
+Manhattan,East Village,6402,141355.91,22.08,12.33,17.5,23.1,1.64,33.64,Stable Zone,17.27,Standard Opportunity Zone
+Manhattan,Bloomingdale,766,16531.37,21.58,12.76,17.8,43.21,2.22,33.17,Stable Zone,18.57,Standard Opportunity Zone
+Manhattan,Seaport,403,12244.44,30.38,17.96,21.75,40.45,7.2,32.4,Stable Zone,17.65,Standard Opportunity Zone
+Manhattan,Clinton West,1618,36562.16,22.6,12.63,18.01,39.06,3.96,32.35,Stable Zone,18.25,Standard Opportunity Zone
+Manhattan,Central Harlem,625,13054.14,20.89,14.01,17.85,40.96,2.88,32.26,Stable Zone,16.99,Standard Opportunity Zone
+Manhattan,SoHo,1974,46971.25,23.79,14.35,16.0,32.42,2.79,31.23,Stable Zone,14.39,Standard Opportunity Zone
+Manhattan,Stuy Town/Peter Cooper Village,348,8163.52,23.46,13.88,18.17,40.52,4.02,31.05,Stable Zone,16.5,Standard Opportunity Zone
+Manhattan,Hudson Sq,1330,30886.25,23.22,13.07,17.1,36.47,3.31,30.76,Stable Zone,15.76,Standard Opportunity Zone
+Unknown,Unknown Zone,930,24927.05,26.8,14.71,18.93,37.31,10.65,30.66,Stable Zone,17.82,Standard Opportunity Zone
+Manhattan,Little Italy/NoLiTa,2413,56624.5,23.47,14.17,16.02,29.3,1.82,30.12,Stable Zone,12.98,Standard Opportunity Zone
+Queens,East Elmhurst,1174,75300.9,64.14,26.63,37.17,35.18,80.32,30.08,Stable Zone,39.89,Moderate Opportunity Zone
+Manhattan,Meatpacking/West Village West,2217,54748.0,24.69,14.5,16.89,29.91,3.74,29.88,Stable Zone,13.63,Standard Opportunity Zone
+Manhattan,East Harlem North,567,11931.85,21.04,13.74,19.97,38.62,3.53,29.31,Stable Zone,15.54,Standard Opportunity Zone
+Manhattan,Greenwich Village South,3866,86778.55,22.45,12.92,16.19,21.44,1.53,27.49,Stable Zone,10.79,Standard Opportunity Zone
+Manhattan,Chinatown,387,10945.83,28.28,17.56,18.19,29.97,7.24,27.02,Stable Zone,10.75,Standard Opportunity Zone
+Manhattan,Two Bridges/Seward Park,346,9245.61,26.72,17.07,19.56,30.92,3.18,26.46,Stable Zone,10.0,Standard Opportunity Zone
+Manhattan,Lower East Side,2746,68338.3,24.89,14.0,18.7,16.68,3.24,21.25,Stable Zone,6.02,Standard Opportunity Zone
+Manhattan,Alphabet City,308,7254.65,23.55,13.95,18.33,21.43,1.3,18.45,Stable Zone,3.1,Standard Opportunity Zone

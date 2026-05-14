@@ -1,0 +1,8 @@
+Metric,Value
+Group A Average Trip Value,27.1
+Group B Average Trip Value,27.36
+Difference B - A,0.26
+Difference B - A (%),0.96
+T-statistic,-3.2419
+P-value,0.001187
+Statistically Significant at 5%,Yes

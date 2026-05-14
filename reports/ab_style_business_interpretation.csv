@@ -1,0 +1,8 @@
+Item,Interpretation
+Winning Group,Group B - Peak-Hour Strategy
+Lower Performing Group,Group A - Standard Hours
+Average Trip Value Difference,0.26
+Average Trip Value Difference (%),0.96
+Statistically Significant,Yes
+Business Interpretation,"Group B - Peak-Hour Strategy shows a higher average trip value than Group A - Standard Hours. This suggests that time-based operational strategy can influence marketplace value. However, because this is an observational A/B-style analysis and not a randomized experiment, the result should be interpreted as business evidence rather than strict causal proof."
+Recommended Action,"Use peak-hour monitoring and targeted driver allocation during high-demand periods. If the platform wants to validate the effect causally, a real randomized incentive experiment should be designed by assigning comparable zones or time windows to treatment and control groups."

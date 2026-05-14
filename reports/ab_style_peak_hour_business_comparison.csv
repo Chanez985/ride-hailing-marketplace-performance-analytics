@@ -1,0 +1,3 @@
+ab_group,Trips,Total_Revenue,Average_Trip_Value,Median_Trip_Value,Average_Distance_KM,Average_Duration_Min,Average_Speed_KMH,High_Value_Trip_Share,Operational_Pressure_Share,Average_Tip_Rate
+Group A - Standard Hours,180023,4877850.52,27.1,19.8,5.43,14.81,19.21,10.23,0.03,12.02
+Group B - Peak-Hour Strategy,109299,2990033.79,27.36,20.64,5.04,15.2,17.35,9.63,0.04,12.22

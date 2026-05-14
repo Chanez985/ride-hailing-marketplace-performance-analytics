@@ -1,0 +1,6 @@
+pickup_period,Trips,Total_Revenue,Average_Trip_Value,Median_Trip_Value,Average_Distance_KM,Average_Duration_Min,Average_Speed_KMH,Peak_Hour_Share,High_Value_Trip_Share,Operational_Pressure_Share
+Midday,84224,2221111.4,26.37,19.32,5.01,15.79,16.39,0.0,9.91,0.04
+Evening Peak,77494,2168616.78,27.98,21.23,5.01,15.23,16.89,100.0,9.77,0.02
+Night,56361,1572584.82,27.9,20.52,5.75,13.73,21.52,0.0,10.51,0.01
+Morning,51178,1361940.31,26.61,19.25,5.43,15.29,19.22,62.15,10.42,0.09
+Late Night,20065,543631.0,27.09,20.52,5.78,13.01,23.42,0.0,8.8,0.01
