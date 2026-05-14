@@ -6,6 +6,14 @@ This project simulates a real business analytics workflow for mobility platforms
 
 ---
 
+## Live Dashboard Demo
+
+Interactive dashboard:
+
+[Open the dashboard](https://chanez985.github.io/ride-hailing-marketplace-performance-analytics/dashboard/)
+
+---
+
 ## Project Objective
 
 The objective of this project is to analyze ride-hailing trip data in order to support business and operational decision-making.
@@ -44,8 +52,8 @@ The project uses New York City Yellow Taxi trip data as a proxy for ride-hailing
 
 Main data sources:
 
-- Yellow taxi trip records
-- Taxi zone lookup table
+- Yellow taxi trip records;
+- Taxi zone lookup table.
 
 The analysis was performed on a sample of **300,000 trips**, cleaned and enriched into a final analytical dataset of **289,322 valid trips**.
 
@@ -55,21 +63,21 @@ The analysis was performed on a sample of **300,000 trips**, cleaned and enriche
 
 The project follows a complete Data Analyst workflow:
 
-1. Project setup and folder organization  
-2. Data loading and sampling  
-3. Data quality assessment  
-4. Data cleaning and business validity checks  
-5. Zone enrichment using pickup and dropoff locations  
-6. Feature engineering  
-7. Global marketplace KPI creation  
-8. Demand analysis  
-9. Revenue and pricing analysis  
-10. Marketplace pressure and opportunity scoring  
-11. SQL data mart creation  
-12. A/B-style experimentation  
-13. Demand forecasting  
-14. Automated Excel reporting  
-15. Interactive HTML dashboard  
+1. Project setup and folder organization;
+2. Data loading and sampling;
+3. Data quality assessment;
+4. Data cleaning and business validity checks;
+5. Zone enrichment using pickup and dropoff locations;
+6. Feature engineering;
+7. Global marketplace KPI creation;
+8. Demand analysis;
+9. Revenue and pricing analysis;
+10. Marketplace pressure and opportunity scoring;
+11. SQL data mart creation;
+12. A/B-style experimentation;
+13. Demand forecasting;
+14. Automated Excel reporting;
+15. Interactive HTML dashboard.
 
 ---
 
@@ -193,7 +201,7 @@ An A/B-style observational analysis was conducted to compare:
 
 The objective was to evaluate whether peak-hour trips generate different business outcomes.
 
-### Main result
+### Main Result
 
 | Metric | Group A | Group B |
 |---|---:|---:|
@@ -227,10 +235,10 @@ The Random Forest model significantly outperformed the baseline model.
 
 The most important predictors were:
 
-1. trips_lag_1;
-2. rolling_mean_3h;
-3. hour;
-4. trips_lag_24.
+1. `trips_lag_1`;
+2. `rolling_mean_3h`;
+3. `hour`;
+4. `trips_lag_24`.
 
 This shows that recent demand is the strongest signal for forecasting future demand.
 
@@ -291,53 +299,86 @@ Report file:
 
 ```text
 reports/ride_hailing_marketplace_kpi_report.xlsx
-Interactive Dashboard
+```
+
+---
+
+## Interactive Dashboard
 
 An interactive HTML dashboard was created to present the main results.
 
 Dashboard file:
 
+```text
 dashboard/index.html
+```
 
 The dashboard includes:
 
-KPI cards;
-demand analysis;
-revenue and pricing analysis;
-marketplace pressure and opportunity zones;
-A/B-style experimentation;
-demand forecasting;
-automated business recommendations.
-Dashboard Screenshots
-Executive KPI Overview
+- KPI cards;
+- demand analysis;
+- revenue and pricing analysis;
+- marketplace pressure and opportunity zones;
+- A/B-style experimentation;
+- demand forecasting;
+- automated business recommendations.
 
-Marketplace Demand Analysis
+---
 
-Revenue & Pricing Analysis
+## Dashboard Screenshots
 
-Marketplace Pressure & Opportunity
+### Executive KPI Overview
 
-A/B-Style Experimentation
+![Executive KPI Overview](screenshots/01_dashboard_overview.png)
 
-Demand Forecasting
+### Marketplace Demand Analysis
 
-Business Recommendations
+![Marketplace Demand Analysis](screenshots/02_marketplace_demand_analysis.png)
 
-Tools and Technologies
-Python
-Pandas
-NumPy
-Plotly
-Scikit-learn
-SQLite
-SQL
-OpenPyXL
-Excel
-HTML
-CSS
-Jupyter Notebook
-Git / GitHub
-Project Structure
+### Revenue & Pricing Analysis
+
+![Revenue & Pricing Analysis](screenshots/03_revenue_pricing_analysis.png)
+
+### Marketplace Pressure & Opportunity
+
+![Marketplace Pressure & Opportunity](screenshots/04_marketplace_pressure_opportunity.png)
+
+### A/B-Style Experimentation
+
+![A/B-Style Experimentation](screenshots/05_ab_style_experimentation.png)
+
+### Demand Forecasting
+
+![Demand Forecasting](screenshots/06_demand_forecasting.png)
+
+### Business Recommendations
+
+![Business Recommendations](screenshots/07_business_recommendations.png)
+
+---
+
+## Tools and Technologies
+
+- Python
+- Pandas
+- NumPy
+- Plotly
+- Scikit-learn
+- SQLite
+- SQL
+- OpenPyXL
+- Excel
+- HTML
+- CSS
+- Jupyter Notebook
+- Git
+- GitHub
+
+---
+
+## Project Structure
+
+```text
 ride-hailing-marketplace-performance-analytics/
 │
 ├── dashboard/
@@ -346,7 +387,6 @@ ride-hailing-marketplace-performance-analytics/
 ├── data/
 │   ├── raw/
 │   └── processed/
-│       └── ride_hailing_marketplace.db
 │
 ├── notebook/
 │   └── ride_hailing_marketplace_analysis.ipynb
@@ -376,52 +416,81 @@ ride-hailing-marketplace-performance-analytics/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-How to Run the Project
-Clone the repository:
+```
+
+---
+
+## How to Run the Project
+
+1. Clone the repository:
+
+```bash
 git clone https://github.com/Chanez985/ride-hailing-marketplace-performance-analytics.git
-Install dependencies:
+```
+
+2. Install dependencies:
+
+```bash
 pip install -r requirements.txt
-Open the notebook:
+```
+
+3. Open the notebook:
+
+```text
 notebook/ride_hailing_marketplace_analysis.ipynb
-Run all notebook cells.
-Open the dashboard:
+```
+
+4. Run all notebook cells.
+
+5. Open the dashboard:
+
+```text
 dashboard/index.html
-Business Recommendations
+```
+
+---
+
+## Business Recommendations
 
 Based on the analysis, the main recommendations are:
 
-Reinforce driver allocation during peak hours, especially between 16h and 19h.
-Monitor Manhattan zones for demand coverage.
-Prioritize airport zones for revenue optimization.
-Protect service availability in JFK Airport and LaGuardia Airport.
-Use forecasting outputs to anticipate demand peaks.
-Design real randomized incentive experiments to validate the impact of peak-hour strategies.
-Portfolio Value
+- Reinforce driver allocation during peak hours, especially between 16h and 19h.
+- Monitor Manhattan zones for demand coverage.
+- Prioritize airport zones for revenue optimization.
+- Protect service availability in JFK Airport and LaGuardia Airport.
+- Use forecasting outputs to anticipate demand peaks.
+- Design real randomized incentive experiments to validate the impact of peak-hour strategies.
+
+---
+
+## Portfolio Value
 
 This project demonstrates strong Data Analyst skills in:
 
-business understanding;
-data cleaning;
-KPI definition;
-feature engineering;
-dashboarding;
-SQL analytics;
-automated reporting;
-A/B-style experimentation;
-demand forecasting;
-business recommendation generation.
+- business understanding;
+- data cleaning;
+- KPI definition;
+- feature engineering;
+- dashboarding;
+- SQL analytics;
+- automated reporting;
+- A/B-style experimentation;
+- demand forecasting;
+- business recommendation generation.
 
 It is designed to be relevant for roles in:
 
-Data Analytics;
-Business Analytics;
-Marketplace Analytics;
-Operations Analytics;
-Commercial Performance Analytics;
-Mobility and Ride-Hailing Analytics.
-Author
+- Data Analytics;
+- Business Analytics;
+- Marketplace Analytics;
+- Operations Analytics;
+- Commercial Performance Analytics;
+- Mobility and Ride-Hailing Analytics.
 
-Chinez Benidir
-Data Science and Statistics student
-GitHub:chanez985
-```text
+---
+
+## Author
+
+**Chinez Benidir**  
+Data Science and Statistics student  
+GitHub: [Chanez985](https://github.com/Chanez985)
